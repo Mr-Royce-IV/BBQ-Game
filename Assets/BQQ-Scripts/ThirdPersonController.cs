@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class ThirdPersonController : MonoBehaviour
 {
+    // Start is called before the first frame update
     public Vector3 moveDirection;
     public float speed = 5.0f;
     // Start is called before the first frame update
@@ -12,13 +13,13 @@ public class ThirdPersonController : MonoBehaviour
 
     }
 
-    //Update is called once per frame
+    // Update is called once per frame
     void FixedUpdate()
     {
         float x = Input.GetAxisRaw("Horizontal");
         float z = Input.GetAxisRaw("Vertical");
 
         moveDirection = new Vector3(x, 0, z);
-        transform.Translate(moveDirection * Time.deltaTime * speed);
+        transform.Translate(moveDirection * Time.fixedDeltaTime * speed);
     }
 }

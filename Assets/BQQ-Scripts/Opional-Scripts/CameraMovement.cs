@@ -1,9 +1,12 @@
+/*
+ 
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class CameraMovement : MonoBehaviour
 {
+
     public Transform player;
     public float mouseSensitivity;
     public float xRot = 0f;
@@ -16,14 +19,14 @@ public class CameraMovement : MonoBehaviour
         player = GameObject.FindGameObjectWithTag("Player").GetComponent<Transform>();
     }
 
-    //Update is called once per frame
+    // Update is called once per frame
     void Update()
     {
         transform.position = player.position;
-        MouseLook();
+        Mouselook();
     }
 
-    void MouseLook()
+    void Mouselook()
     {
         float mouseX = Input.GetAxis("Mouse X") * Time.deltaTime * mouseSensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * Time.deltaTime * mouseSensitivity;
@@ -33,6 +36,8 @@ public class CameraMovement : MonoBehaviour
 
         transform.localRotation = Quaternion.Euler(xRot, 0, 0);
         player.Rotate(Vector3.up * mouseX);
+
     }
 }
 
+*/
