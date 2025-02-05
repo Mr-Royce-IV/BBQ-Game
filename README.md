@@ -1,2 +1,15 @@
-# BBQ-Game
- Story-Game
+* BBQ-Game
+ 
+Game genre: story game
+
+Dylan Music: https://get-bandlab.app.link/invite-link?$canonical_url=https://www.bandlab.com/join/tuqeqrs&$fallback_url=https://www.bandlab.com/join/tuqeqrs & https://get-bandlab.app.link/invite-link?$canonical_url=https://www.bandlab.com/join/tuqeqrs&$fallback_url=https://www.bandlab.com/join/tuqeqrs
+
+Mateo's Lore: https://docs.google.com/document/d/1DDquYOvAjGE7l36uAFvs7WLVi4WldNYZsCjlm63WAs0/edit?usp=sharing
+
+GDD: https://docs.google.com/document/d/1uqJaksNh9gQEXRR0pRES92h7nv3OgOjio0zha9lKISQ/edit?usp=sharing
+
+Project Representation: https://docs.google.com/presentation/d/1jjVHVScWiMPlz5dgnkHxOZWWcINbpErvL8scmTIQask/edit#slide=id.p
+
+GPP: https://docs.google.com/spreadsheets/d/1RvZ_y5wT5VDk_MIEajLm50HQxF1eH81k9XI2AH-R8Zc/edit?usp=sharing
+
+Magma: https://magma.com/d/p56kf90kZt
