@@ -8,6 +8,8 @@ Enemy Area: https://get-bandlab.app.link/invite-link?$canonical_url=https://www.
 
 Mateo's Lore: https://docs.google.com/document/d/1DDquYOvAjGE7l36uAFvs7WLVi4WldNYZsCjlm63WAs0/edit?usp=sharing
 
+Design Ideas: https://docs.google.com/document/d/1Q_Ch9_5fD1uOl72DzCvEkfVr2zlXl9kNdf3mLvCkO-g/edit?usp=sharing
+
 GDD: https://docs.google.com/document/d/1uqJaksNh9gQEXRR0pRES92h7nv3OgOjio0zha9lKISQ/edit?usp=sharing
 
 Project Representation: https://docs.google.com/presentation/d/1jjVHVScWiMPlz5dgnkHxOZWWcINbpErvL8scmTIQask/edit#slide=id.p
