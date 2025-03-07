@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 2
   tags:
   - Enemy Ai
+  - Enemy
+  - Ammo
   layers:
   - Default
   - TransparentFX

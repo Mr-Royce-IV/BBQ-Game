@@ -1,21 +1,19 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class HealthBar : MonoBehaviour
 {
-    public GameObject playerMain;
-    public GameObject enemy;
+    public Slider healthSlider;
 
-    // Start is called before the first frame update
-    void Start()
+    public void SetSlider(float amount)
     {
-        
+        healthSlider.value = amount;
     }
-
-    // Update is called once per frame
-    void Update()
+    public void SetSliderMax(float amount)
     {
-        
+        healthSlider.maxValue = amount;
+        SetSlider(amount);
     }
 }

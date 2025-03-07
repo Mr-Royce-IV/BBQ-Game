@@ -21,6 +21,16 @@ public class MyEnemy : MonoBehaviour
 
         distance = Vector3.Distance(this.transform.position, Player.position);
 
-        //enemy.SetDestination(Player.position);
+        enemy.SetDestination(Player.position);
     }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.tag == "Player")
+        {
+            Destroy(collision.gameObject);
+        }
+    }
+
 }
+

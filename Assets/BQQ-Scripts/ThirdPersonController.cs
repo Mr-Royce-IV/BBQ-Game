@@ -33,15 +33,32 @@ public class ThirdPersonController : MonoBehaviour
     public bool canJump;
     public bool doubleJump;
     public float speed = 5.0f;
+
+    /*
+    public MovementState state;
+
+    public enum MovementState
+    {
+        walking,
+        sprinting,
+        air,
+    }
+    */
+
+    Rigidbody rb;
+
     // Start is called before the first frame update
     void Start()
     {
-
+        rb = GetComponent<Rigidbody>();
+        rb.freezeRotation = true;
     }
 
     // Update is called once per frame
     void FixedUpdate()
     {
+        // ground check
+        //grounded = Physics.Raycast(transform.position, Vector3.down, playerHeight * 0.5f + 0.2f.whatIsGrounded);
         
          //#Alternate player control
         float x = Input.GetAxisRaw("Horizontal");
@@ -51,6 +68,7 @@ public class ThirdPersonController : MonoBehaviour
         moveDirection = new Vector3(x, 0, z);
         transform.Translate(moveDirection * Time.fixedDeltaTime * speed);
 
+        //jump Key
         if (Input.GetKeyDown(KeyCode.Space))
         {
             if (canJump == true)
@@ -63,6 +81,25 @@ public class ThirdPersonController : MonoBehaviour
                 doubleJump = false;
                 GetComponent<Rigidbody>().AddForce(jumpMoveForce);
             }
+        }
+
+        //cfouch
+        if (Input.GetKeyDown(KeyCode.RightShift))
+        {
+            transform.localScale = new Vector3(transform.localScale.x, transform.localScale.y, transform.localScale.z);
+            rb.AddForce(Vector3.down * 5f, ForceMode.Impulse); 
+        }
+
+        //spring
+        if (Input.GetKey(KeyCode.LeftShift))
+        {
+            speed = 10.0f;
+
+        }
+        else {
+
+            speed = 5.0f;
+
         }
 
         /*
@@ -90,4 +127,30 @@ public class ThirdPersonController : MonoBehaviour
 
 
     }
+
+    /*
+    private void StateHandler()
+    {
+
+        //Mode - Sprinting
+        if (grounded && Input.GetKey(sprintKey))
+        {
+            state = MovementState.sprinting;
+            moveSpeed = sprintSpeed;
+        }
+
+        //Mode - Walking
+        else if (grounded) {
+
+            state = MovementState.walking;
+            moveSpeed = walkspeed;
+        }
+
+        //Mode - Air
+        else {
+            state = MovementState.air;
+        }
+    
+    }
+    */
 }
