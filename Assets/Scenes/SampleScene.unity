@@ -395,9 +395,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 77250119}
+  value: 0
 --- !u!195 &77250119
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -1294,9 +1296,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 480361790}
+  value: 0
 --- !u!195 &480361790
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -1482,7 +1486,7 @@ GameObject:
   - component: {fileID: 506951043}
   - component: {fileID: 506951042}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1656,7 +1660,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 10
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 10
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -1878,9 +1882,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 0}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 632947753}
+  value: 0
 --- !u!1 &647936412
 GameObject:
   m_ObjectHideFlags: 0
@@ -2311,9 +2317,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 753777142}
+  value: 0
 --- !u!195 &753777142
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -2704,7 +2712,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963194225}
-  m_LocalRotation: {x: 0.082155444, y: -0.00000003429643, z: 0.0000000028271958, w: 0.9966196}
+  m_LocalRotation: {x: 0.082155444, y: 0.00000003429643, z: -0.0000000028271958, w: 0.9966196}
   m_LocalPosition: {x: -5.0465527, y: 7.4533186, z: -10.034103}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -3235,7 +3243,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1254493583}
-  m_LocalRotation: {x: 0.08215545, y: -0.000000017148215, z: 0.0000000014135981, w: 0.9966195}
+  m_LocalRotation: {x: 0.08215545, y: 0.000000017148214, z: -0.0000000014135979, w: 0.9966195}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -3278,9 +3286,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 1279266102}
+  value: 0
 --- !u!195 &1279266102
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -3487,9 +3497,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 1387207642}
+  value: 0
 --- !u!195 &1387207642
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -3639,9 +3651,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 1407098993}
+  value: 0
 --- !u!195 &1407098993
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -3909,7 +3923,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1495435911}
-  m_LocalRotation: {x: 0.17067231, y: -0.000000016953926, z: 0.0000000029366534, w: 0.98532784}
+  m_LocalRotation: {x: 0.17067231, y: 0.000000016953926, z: -0.0000000029366534, w: 0.98532784}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -4354,7 +4368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8eb6c57a6bd56f448991a17db356863c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 100
+  maxHealth: 10
   healthBar: {fileID: 1625339143}
 --- !u!1 &1756939137
 GameObject:
@@ -4570,9 +4584,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 1804333520}
+  value: 0
 --- !u!195 &1804333520
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -5061,9 +5077,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 1864413611}
+  value: 0
 --- !u!195 &1864413611
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -5192,6 +5210,8 @@ GameObject:
   - component: {fileID: 1899858680}
   - component: {fileID: 1899858679}
   - component: {fileID: 1899858678}
+  - component: {fileID: 1899858683}
+  - component: {fileID: 1899858684}
   m_Layer: 0
   m_Name: Ammo
   m_TagString: Ammo
@@ -5293,6 +5313,31 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 31
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1899858683
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899858677}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1899858684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899858677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d24e511e1f553c4fb31f3e7f090ec6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1902856397
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5786,9 +5831,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0c7b92464b802b4ab8f48e897f303ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  healthSlider: {fileID: 567424793}
   distance: 0
   Player: {fileID: 1625339139}
   enemy: {fileID: 2086719690}
+  value: 0
 --- !u!195 &2086719690
 NavMeshAgent:
   m_ObjectHideFlags: 0

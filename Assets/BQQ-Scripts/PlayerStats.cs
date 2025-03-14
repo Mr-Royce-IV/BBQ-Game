@@ -30,9 +30,9 @@ public class PlayerStats : MonoBehaviour
         currentHealth -= amount;
         healthBar.SetSlider(currentHealth);
     }
-    public void HealPlayer(float amount)
+    public void HealPlayer(float amountDamage)
     {
-        currentHealth += amount;
+        currentHealth += amountDamage;
         healthBar.SetSlider(currentHealth);
     }
     private void Die()

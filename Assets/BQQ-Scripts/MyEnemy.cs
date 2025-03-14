@@ -1,13 +1,19 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class MyEnemy : MonoBehaviour
 {
 
+    public Slider healthSlider;
+
+    
+
     public float distance;
     public Transform Player;
     public UnityEngine.AI.NavMeshAgent enemy;
+    public int value;
 
     // Start is called before the first frame update
     void Start()
@@ -20,16 +26,31 @@ public class MyEnemy : MonoBehaviour
     {
 
         distance = Vector3.Distance(this.transform.position, Player.position);
+        
 
-        enemy.SetDestination(Player.position);
+        if (distance < 25)
+        {
+            // too far etc.
+            enemy.SetDestination(Player.position);
+        }
+
     }
+
 
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.tag == "Player")
         {
-            Destroy(collision.gameObject);
+            healthSlider.value -= 1;
+
         }
+
+        if(collision.gameObject.tag == "Player" && healthSlider.value == 0)
+         {
+            Destroy(collision.gameObject);
+         }
+
+
     }
 
 }
