@@ -84,7 +84,7 @@ public class ThirdPersonController : MonoBehaviour
         }
 
         //cfouch
-        if (Input.GetKeyDown(KeyCode.RightShift))
+        if (Input.GetKeyDown(KeyCode.LeftControl))
         {
             transform.localScale = new Vector3(transform.localScale.x, transform.localScale.y, transform.localScale.z);
             rb.AddForce(Vector3.down * 5f, ForceMode.Impulse); 
