@@ -33,5 +33,8 @@ public class ThirdPersonCam : MonoBehaviour
 
         if (inputDir != Vector3.zero)
             playerObj.forward = Vector3.Slerp(playerObj.forward, inputDir.normalized, Time.deltaTime * rotationSpeed);
+
+        //
+        player.transform.eulerAngles = new Vector3(0, player.transform.eulerAngles.y + horizontalInput, 0);
     }
 }
