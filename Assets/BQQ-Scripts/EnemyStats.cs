@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-public class PlayerStats : MonoBehaviour
+public class EnemyStats : MonoBehaviour
 {
     [SerializeField] private float maxHealth;
 
@@ -20,10 +20,6 @@ public class PlayerStats : MonoBehaviour
         {
             currentHealth = maxHealth;
         }
-        if (currentHealth <= 0)
-        {
-            Die();
-        }
     }
     public void TakeDamage(float amount)
     {
@@ -34,15 +30,5 @@ public class PlayerStats : MonoBehaviour
     {
         currentHealth += amountDamage;
         healthBar.SetSlider(currentHealth);
-    }
-    private void Die()
-    {
-        Debug.Log("You died!");
-
-        //Play death animation
-
-        //Activate death screen
-
-        //...
     }
 }

@@ -1,9 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Ammo : MonoBehaviour
 {
+
+    public Slider healthSlider;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -20,7 +24,15 @@ public class Ammo : MonoBehaviour
     {
         if (collision.gameObject.tag == "Enemy")
         {
+            healthSlider.value -= 1;
+
+        }
+
+        if (collision.gameObject.tag == "Enemy" && healthSlider.value == 0)
+        {
             Destroy(collision.gameObject);
         }
+
+
     }
 }
