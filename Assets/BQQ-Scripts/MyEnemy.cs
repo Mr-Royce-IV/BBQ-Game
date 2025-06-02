@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-
+using UnityEngine.SceneManagement;
 public class MyEnemy : MonoBehaviour
 {
 
@@ -48,8 +48,8 @@ public class MyEnemy : MonoBehaviour
         if(collision.gameObject.tag == "Player" && healthSlider.value == 0)
          {
             Destroy(collision.gameObject);
-         }
-
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        }
 
     }
 
